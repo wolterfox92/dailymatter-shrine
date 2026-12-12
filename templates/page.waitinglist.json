@@ -336,23 +336,38 @@
       "blocks": {
         "benefit-1": {
           "type": "benefit",
-          "settings": { "icon": "bolt", "title": "Dagelijkse energie" }
+          "settings": {
+            "icon": "bolt",
+            "title": "Dagelijkse energie"
+          }
         },
         "benefit-2": {
           "type": "benefit",
-          "settings": { "icon": "brightness_5", "title": "Minder vermoeidheid" }
+          "settings": {
+            "icon": "brightness_5",
+            "title": "Minder vermoeidheid"
+          }
         },
         "benefit-3": {
           "type": "benefit",
-          "settings": { "icon": "fitness_center", "title": "Boost fysieke prestaties" }
+          "settings": {
+            "icon": "fitness_center",
+            "title": "Boost fysieke prestaties"
+          }
         },
         "benefit-4": {
           "type": "benefit",
-          "settings": { "icon": "spa", "title": "Ondersteun herstel" }
+          "settings": {
+            "icon": "spa",
+            "title": "Ondersteun herstel"
+          }
         },
         "benefit-5": {
           "type": "benefit",
-          "settings": { "icon": "water_drop", "title": "Blijf gehydrateerd" }
+          "settings": {
+            "icon": "water_drop",
+            "title": "Blijf gehydrateerd"
+          }
         }
       },
       "block_order": [
@@ -684,7 +699,7 @@
         "heading_size_max": 38,
         "flag": "Eerste batch",
         "card_title": "Energy Matters — Black Cherry",
-        "product": "daily-elektrolyte",
+        "product": "energy-matters",
         "discount_percent": 25,
         "money_format": "compact",
         "price_title": "Jouw prijs als early adopter",

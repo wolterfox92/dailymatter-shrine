@@ -1327,7 +1327,7 @@
       ],
       "name": "Custom bundle builder",
       "settings": {
-        "product": "daily-elektrolyte",
+        "product": "energy-matters",
         "bundle_size": 3,
         "discount_pct": 25,
         "skip_cart": false,
